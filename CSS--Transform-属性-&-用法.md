@@ -55,4 +55,6 @@ translate 设置位移量的百分比是相对元素自身宽高来计算的
 ```
 效果：
 
+[新图片](images／translate.png)
+
 
