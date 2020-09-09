@@ -83,4 +83,4 @@ transition-timing-function：ease-in-out; //慢速开始慢速结束
 </style>
 
 ```
-查看效果
+[查看效果](demo/transition.html)
