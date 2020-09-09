@@ -48,6 +48,7 @@ transition-timing-function：ease-in-out; //慢速开始慢速结束
     </div>
   </section>
 /* 样式 */
+<style>
 .trans-list {
   width:8%;
   height: 64px;
@@ -79,6 +80,7 @@ transition-timing-function：ease-in-out; //慢速开始慢速结束
   border-radius: 25px;
   transform: rotate(360deg);
 }
+</style>
 
 ```
 查看效果
