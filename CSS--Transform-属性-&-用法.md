@@ -180,7 +180,33 @@ skew(): 对应 Y 轴的斜切
 <section class = "box">
       <div class = "item skew">skew</div>
     </section>
+/* 样式 */
+.skew {
+        transform: skew(-45deg)
+      }
 
 ```
+![skew](images/skew.png)
 
 ## transform-origin
+
+参数：
+1. X 轴： left|center|right|lengh|%
+2. Y 轴： top|center|bottom|lengh|%
+3. Z 轴： length
+
+注意：
+1. transform-origin 一般用在动画效果中 和 transition 或者 animation 一起使用
+2. CSS3 新增角度参数： deg|grad|rad|turn(圈)
+
+不同浏览器上使用：
+```html
+transform: rotate(45deg);
+-ms-transform: rotate(45deg);/* IE */
+-ms-transform-origin: 0 0;  
+-moz-transform: rotate(45deg);/* FireFox */
+-moz-transform-origin: 0 0;  
+-webkit-transform: rotate(45deg); /* Safari Opera and Chrome */ 
+-webkit-transform-origin: 0 0;  
+```
+
