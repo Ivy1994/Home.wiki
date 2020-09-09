@@ -83,4 +83,4 @@ transition-timing-function：ease-in-out; //慢速开始慢速结束
 </style>
 
 ```
-[查看效果](https://github.com/Ivy1994/Home/demo/transition.html)
+[查看效果](http://htmlpreview.github.io/?https://github.com/Ivy1994/Home/blob/master/demo/transition.html)
