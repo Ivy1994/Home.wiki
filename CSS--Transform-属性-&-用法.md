@@ -121,7 +121,7 @@ rotateZ(): 指定 Z 轴旋转角度
 ```
 效果图
 
-![rotate](images/rotate.png)
+![rotate](images/ratate.png)
 
 ## scale 缩放
 
