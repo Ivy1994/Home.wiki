@@ -7,3 +7,5 @@
 * Flex 布局
 * box-reflect 倒影
 * box-shadow 阴影
+* vh & vw 长度单位
+* line-gradient & transpa
