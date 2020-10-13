@@ -8,4 +8,5 @@
 * box-reflect 倒影
 * box-shadow 阴影
 * vh & vw 长度单位
-* line-gradient & transpa
+* line-gradient & transparent
+* calc & css 变量
