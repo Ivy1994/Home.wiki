@@ -11,7 +11,7 @@
 * animation-play-state
 
 用法：
-animate: animation-name animation-duration animation-timing-function animation-delay animation-direction animation-iteration-count animation-fill-mode animation-paly-state
+animation: animation-name animation-duration animation-timing-function animation-delay animation-direction animation-iteration-count animation-fill-mode animation-paly-state
 
 ## animation-name
 该属性用于指定 @keyframes 动画的名称。定义关键帧需要使用 @keyframes 规则。样式语句中可一使用 form...to... 或者百分比来定义
