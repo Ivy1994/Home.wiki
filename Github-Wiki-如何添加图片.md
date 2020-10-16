@@ -22,4 +22,4 @@
 
 4. 在 wiki 中引用文件
 
-> [新图片]（images/a.png）
+> ![新图片]（images/a.png）
