@@ -58,3 +58,50 @@ both
 ## animation-play-state:
 paused running
 
+## 例子
+```html
+<div class = "box">
+  <div class = "object"></div>
+</div>
+
+<style>
+body {
+  background: #000;
+  height: 100vh;
+}
+
+.box {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.object {
+  width: 100px;
+  height:100px;
+  background: #4dd5f76c;
+  transform: scale(0.1);
+  animation: myAnimation 5s ease-out infinite;
+}
+
+@keyframes myAnimation {
+  0% {
+    transform: translateY(0) scale(0.1);
+    border-radius: 0px;
+  }
+  50% {
+    transform: translateY(200px) scale(1);
+    border-radius: 50px;
+    background: #ffa6008f;
+  }
+  100% {
+    transform: translateY(0) scale(0.1);
+    border-radius: 100px;
+    background: #ff0000;
+  }
+}
+</style>
+```
+[animation](images/animation.gif)
