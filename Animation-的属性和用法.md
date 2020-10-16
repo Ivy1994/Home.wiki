@@ -104,4 +104,4 @@ body {
 }
 </style>
 ```
-[animation](images/animation.gif)
+![animation](images/animation.gif)
