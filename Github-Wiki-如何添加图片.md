@@ -8,15 +8,12 @@
 2. 创建一个 images　目录
 
 > cd xx.wiki
-
 > mkdir images
 
 3. 把文件添加到图片目录
 
 > git add -A
-
 > git commit -m ''
-
 > git push
 
 
