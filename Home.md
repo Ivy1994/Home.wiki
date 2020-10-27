@@ -14,3 +14,8 @@
 * calc & css 变量
 ## 面试
 * 第一次面试（20201027）
+** 1. CSS 长度和宽度单位总结
+** 2. localStorage and sessionStroange & cookie 以及 cookie 与前后台之间的通信
+** 3. Grid 网格布局
+** 4. 深拷贝和浅拷贝
+** 5. http 协议
