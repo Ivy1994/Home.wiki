@@ -19,3 +19,6 @@
 > 3. Grid 网格布局
 > 4. 深拷贝和浅拷贝
 > 5. http 协议
+> 6. for in 和 for of 的区别
+## JavaScript
+* Number parseInt() & parseFloat()
